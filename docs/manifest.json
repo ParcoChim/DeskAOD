@@ -1,0 +1,9 @@
+{
+  "name": "DeskAOD — 香港床頭常亮面板",
+  "short_name": "DeskAOD",
+  "start_url": "./index.html",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#070c1a",
+  "theme_color": "#070c1a"
+}

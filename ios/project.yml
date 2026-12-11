@@ -1,0 +1,23 @@
+name: DeskAOD
+options:
+  bundleIdPrefix: com.deskaod
+  deploymentTarget:
+    iOS: "16.0"
+targets:
+  DeskAOD:
+    type: application
+    platform: iOS
+    sources:
+      - path: DeskAOD
+        excludes:
+          - Info.plist
+    info:
+      path: DeskAOD/Info.plist
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.deskaod.app
+        MARKETING_VERSION: "2.0.0"
+        CURRENT_PROJECT_VERSION: "2"
+        SWIFT_VERSION: "5.9"
+        TARGETED_DEVICE_FAMILY: "1,2"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon

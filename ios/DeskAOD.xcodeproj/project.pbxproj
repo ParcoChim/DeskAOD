@@ -1,0 +1,312 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		DA0000010000000000000001 /* DeskAODApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA0000020000000000000001 /* DeskAODApp.swift */; };
+		DA0000010000000000000002 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA0000020000000000000002 /* Models.swift */; };
+		DA0000010000000000000003 /* TransitService.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA0000020000000000000003 /* TransitService.swift */; };
+		DA0000010000000000000004 /* WeatherService.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA0000020000000000000004 /* WeatherService.swift */; };
+		DA0000010000000000000005 /* CalendarService.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA0000020000000000000005 /* CalendarService.swift */; };
+		DA0000010000000000000006 /* SettingsStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA0000020000000000000006 /* SettingsStore.swift */; };
+		DA0000010000000000000007 /* DeskTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA0000020000000000000007 /* DeskTheme.swift */; };
+		DA0000010000000000000008 /* DeskViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA0000020000000000000008 /* DeskViewModel.swift */; };
+		DA0000010000000000000009 /* LeftClockWeatherView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA0000020000000000000009 /* LeftClockWeatherView.swift */; };
+		DA0000010000000000000010 /* TransitPanelView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA0000020000000000000010 /* TransitPanelView.swift */; };
+		DA0000010000000000000011 /* CalendarAgendaView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA0000020000000000000011 /* CalendarAgendaView.swift */; };
+		DA0000010000000000000012 /* RoutePickerSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA0000020000000000000012 /* RoutePickerSheet.swift */; };
+		DA0000010000000000000013 /* SettingsSheetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA0000020000000000000013 /* SettingsSheetView.swift */; };
+		DA0000010000000000000014 /* DeskDashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA0000020000000000000014 /* DeskDashboardView.swift */; };
+		DA0000010000000000000015 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = DA0000020000000000000015 /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		DA0000020000000000000000 /* DeskAOD.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = DeskAOD.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		DA0000020000000000000001 /* DeskAODApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeskAODApp.swift; sourceTree = "<group>"; };
+		DA0000020000000000000002 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		DA0000020000000000000003 /* TransitService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TransitService.swift; sourceTree = "<group>"; };
+		DA0000020000000000000004 /* WeatherService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeatherService.swift; sourceTree = "<group>"; };
+		DA0000020000000000000005 /* CalendarService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarService.swift; sourceTree = "<group>"; };
+		DA0000020000000000000006 /* SettingsStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsStore.swift; sourceTree = "<group>"; };
+		DA0000020000000000000007 /* DeskTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeskTheme.swift; sourceTree = "<group>"; };
+		DA0000020000000000000008 /* DeskViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeskViewModel.swift; sourceTree = "<group>"; };
+		DA0000020000000000000009 /* LeftClockWeatherView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LeftClockWeatherView.swift; sourceTree = "<group>"; };
+		DA0000020000000000000010 /* TransitPanelView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TransitPanelView.swift; sourceTree = "<group>"; };
+		DA0000020000000000000011 /* CalendarAgendaView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarAgendaView.swift; sourceTree = "<group>"; };
+		DA0000020000000000000012 /* RoutePickerSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RoutePickerSheet.swift; sourceTree = "<group>"; };
+		DA0000020000000000000013 /* SettingsSheetView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsSheetView.swift; sourceTree = "<group>"; };
+		DA0000020000000000000014 /* DeskDashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeskDashboardView.swift; sourceTree = "<group>"; };
+		DA0000020000000000000015 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		DA0000020000000000000016 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		DA0000030000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		DA0000040000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				DA0000040000000000000002 /* DeskAOD */,
+				DA0000040000000000000005 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		DA0000040000000000000002 /* DeskAOD */ = {
+			isa = PBXGroup;
+			children = (
+				DA0000020000000000000001 /* DeskAODApp.swift */,
+				DA0000040000000000000003 /* Data */,
+				DA0000040000000000000004 /* UI */,
+				DA0000020000000000000015 /* Assets.xcassets */,
+				DA0000020000000000000016 /* Info.plist */,
+			);
+			path = DeskAOD;
+			sourceTree = "<group>";
+		};
+		DA0000040000000000000003 /* Data */ = {
+			isa = PBXGroup;
+			children = (
+				DA0000020000000000000002 /* Models.swift */,
+				DA0000020000000000000003 /* TransitService.swift */,
+				DA0000020000000000000004 /* WeatherService.swift */,
+				DA0000020000000000000005 /* CalendarService.swift */,
+				DA0000020000000000000006 /* SettingsStore.swift */,
+			);
+			path = Data;
+			sourceTree = "<group>";
+		};
+		DA0000040000000000000004 /* UI */ = {
+			isa = PBXGroup;
+			children = (
+				DA0000020000000000000007 /* DeskTheme.swift */,
+				DA0000020000000000000008 /* DeskViewModel.swift */,
+				DA0000020000000000000009 /* LeftClockWeatherView.swift */,
+				DA0000020000000000000010 /* TransitPanelView.swift */,
+				DA0000020000000000000011 /* CalendarAgendaView.swift */,
+				DA0000020000000000000012 /* RoutePickerSheet.swift */,
+				DA0000020000000000000013 /* SettingsSheetView.swift */,
+				DA0000020000000000000014 /* DeskDashboardView.swift */,
+			);
+			path = UI;
+			sourceTree = "<group>";
+		};
+		DA0000040000000000000005 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				DA0000020000000000000000 /* DeskAOD.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		DA0000050000000000000001 /* DeskAOD */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DA0000080000000000000002 /* Build configuration list for PBXNativeTarget "DeskAOD" */;
+			buildPhases = (
+				DA0000060000000000000001 /* Sources */,
+				DA0000030000000000000001 /* Frameworks */,
+				DA0000070000000000000001 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = DeskAOD;
+			productName = DeskAOD;
+			productReference = DA0000020000000000000000 /* DeskAOD.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		DA0000090000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1540;
+				LastUpgradeCheck = 1540;
+				TargetAttributes = {
+					DA0000050000000000000001 = {
+						CreatedOnToolsVersion = 15.4;
+					};
+				};
+			};
+			buildConfigurationList = DA0000080000000000000001 /* Build configuration list for PBXProject "DeskAOD" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = "zh-HK";
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+				"zh-HK",
+			);
+			mainGroup = DA0000040000000000000001;
+			productRefGroup = DA0000040000000000000005 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				DA0000050000000000000001 /* DeskAOD */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		DA0000070000000000000001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DA0000010000000000000015 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		DA0000060000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DA0000010000000000000001 /* DeskAODApp.swift in Sources */,
+				DA0000010000000000000002 /* Models.swift in Sources */,
+				DA0000010000000000000003 /* TransitService.swift in Sources */,
+				DA0000010000000000000004 /* WeatherService.swift in Sources */,
+				DA0000010000000000000005 /* CalendarService.swift in Sources */,
+				DA0000010000000000000006 /* SettingsStore.swift in Sources */,
+				DA0000010000000000000007 /* DeskTheme.swift in Sources */,
+				DA0000010000000000000008 /* DeskViewModel.swift in Sources */,
+				DA0000010000000000000009 /* LeftClockWeatherView.swift in Sources */,
+				DA0000010000000000000010 /* TransitPanelView.swift in Sources */,
+				DA0000010000000000000011 /* CalendarAgendaView.swift in Sources */,
+				DA0000010000000000000012 /* RoutePickerSheet.swift in Sources */,
+				DA0000010000000000000013 /* SettingsSheetView.swift in Sources */,
+				DA0000010000000000000014 /* DeskDashboardView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		DA0000100000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		DA0000100000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		DA0000100000000000000003 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 2;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = DeskAOD/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 2.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.deskaod.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		DA0000100000000000000004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 2;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = DeskAOD/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 2.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.deskaod.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		DA0000080000000000000001 /* Build configuration list for PBXProject "DeskAOD" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DA0000100000000000000001 /* Debug */,
+				DA0000100000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		DA0000080000000000000002 /* Build configuration list for PBXNativeTarget "DeskAOD" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DA0000100000000000000003 /* Debug */,
+				DA0000100000000000000004 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = DA0000090000000000000001 /* Project object */;
+}

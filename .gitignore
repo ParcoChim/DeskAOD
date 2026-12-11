@@ -1,0 +1,13 @@
+# Android
+android/.gradle/
+android/local.properties
+android/**/build/
+*.iml
+.idea/
+
+# iOS / Xcode
+ios/build/
+ios/DerivedData/
+*.xcuserdata
+*.xcscmblueprint
+.DS_Store
